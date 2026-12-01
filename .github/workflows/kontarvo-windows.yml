@@ -294,7 +294,11 @@ jobs:
 
       - name: Kontarvo-Einstellungsdatei beilegen
         shell: bash
-        run: cp ./kontarvo/custom.txt ./rustdesk/custom.txt
+        run: |
+          cp ./kontarvo/custom.txt ./rustdesk/custom.txt
+          # Der Fern-Drucker-Baustein beendet das Programm, sobald es nicht mehr RustDesk heisst (geprueft am 01.12.2026).
+          rm -f ./rustdesk/printer_driver_adapter.dll
+          rm -rf ./rustdesk/drivers
 
       - name: find Runner.res
         # Windows: find Runner.res (compiled from ./flutter/windows/runner/Runner.rc), copy to ./Runner.res

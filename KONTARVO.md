@@ -16,3 +16,5 @@ Dies ist eine geänderte Kopie von RustDesk 1.5.3. Die Änderungen (Stand 01.12.
 
 An der Fernwartung selbst (Bildübertragung, Verschlüsselung, Verbindungsaufbau) ist nichts geändert.
 - signierte Einstellungsdatei `kontarvo/custom.txt` (lesbare Fassung daneben: `kontarvo/einstellung-kunde.json`), wird beim Bau neben das Programm gelegt
+- der Fern-Drucker-Baustein (`printer_driver_adapter.dll`, Ordner `drivers`) wird nicht mitgeliefert; er beendet das Programm, sobald es einen eigenen Namen trägt
+- Name der äußeren Programmdatei in den Dateieigenschaften (`libs/portable/Cargo.toml`)
