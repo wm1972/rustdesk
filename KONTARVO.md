@@ -15,3 +15,4 @@ Dies ist eine geänderte Kopie von RustDesk 1.5.3. Die Änderungen (Stand 01.12.
   `ci.yml` und `flutter-ci.yml` sind in diesem Zweig entfernt
 
 An der Fernwartung selbst (Bildübertragung, Verschlüsselung, Verbindungsaufbau) ist nichts geändert.
+- signierte Einstellungsdatei `kontarvo/custom.txt` (lesbare Fassung daneben: `kontarvo/einstellung-kunde.json`), wird beim Bau neben das Programm gelegt
